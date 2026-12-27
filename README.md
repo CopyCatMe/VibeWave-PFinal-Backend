@@ -1,8 +1,6 @@
-# VibeWabe: backend
+# VibeWave: backend
 
-API de [VibeWabe](https://github.com/CopyCatMe/VibeWabe-PFinal), un reproductor de música web. Gestiona los usuarios, las canciones y los me gusta.
-
-**[Ver la aplicación](https://vibe-wabe-olive.vercel.app)**
+API de [VibeWave](https://github.com/CopyCatMe/VibeWabe-PFinal), un reproductor de música web. Gestiona los usuarios, las canciones y los me gusta.
 
 ## Tecnologías
 
