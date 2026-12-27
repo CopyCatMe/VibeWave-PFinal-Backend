@@ -12,9 +12,9 @@
     "bcrypt": "^5.1.1",
     "cloudinary": "^2.6.0",
     "mongodb": "^6.14.2",
-    "next": "15.2.2",
+    "next": "^15.5.31",
     "next-cloudinary": "^6.16.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }
