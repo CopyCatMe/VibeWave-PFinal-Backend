@@ -1,6 +1,6 @@
 # VibeWave: backend
 
-API de [VibeWave](https://github.com/CopyCatMe/VibeWabe-PFinal), un reproductor de música web. Gestiona los usuarios, las canciones y los me gusta.
+API de [VibeWave](https://github.com/CopyCatMe/VibeWave-PFinal), un reproductor de música web. Gestiona los usuarios, las canciones y los me gusta.
 
 ## Tecnologías
 
@@ -30,8 +30,8 @@ Las peticiones llevan la clave de la aplicación en la cabecera `x-api-key`.
 Necesitas Node.js y una base de datos MongoDB.
 
 ```bash
-git clone https://github.com/CopyCatMe/VibeWabe-PFinal-Backend.git
-cd VibeWabe-PFinal-Backend
+git clone https://github.com/CopyCatMe/VibeWave-PFinal-Backend.git
+cd VibeWave-PFinal-Backend
 npm install
 cp .env.example .env
 npm run dev
